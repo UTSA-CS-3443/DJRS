@@ -67,6 +67,4 @@ data/djrs.db
 - WIP
 
 ## Notes and Known Bugs
-- WIP
 - Images will not appear sometimes when on UTSA Wi-Fi.
-- 
