@@ -64,7 +64,10 @@ data/djrs.db
 ```
 
 ## Importing Spotify Listening History
-- WIP
+- Collect API keys.
+- Open spotify.properties.example in root folder.
+- Copy over API keys to the corresponding names in the file.
+- Rename spotify.properties.example to "spotify.properties" (I.e. remove ".example").
 
 ## Notes and Known Bugs
 - Images will not appear sometimes when on UTSA Wi-Fi.
