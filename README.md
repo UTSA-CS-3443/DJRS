@@ -68,3 +68,9 @@ data/djrs.db
 
 ## Notes and Known Bugs
 - Images will not appear sometimes when on UTSA Wi-Fi.
+- Edit/Create pages when un-maximized will break tables and buttons.
+- Clicking "Add All" adds additional unnecessary counts to each track.
+- Pie chart is broken and will be removed in the next few commits.
+- Add Manual accepts 0 plays.
+- Track search with no matches shows "No songs yet."
+- Error messages not updating when fixed.
